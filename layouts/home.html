@@ -1,0 +1,9 @@
+{{ define "main" }}
+<header><p class="eyebrow">Writer &amp; endlessly curious human</p><h1>{{ .Title }}</h1></header>
+<div class="bio">{{ .Content }}</div>
+<nav aria-label="My writing" class="publications">
+<div class="publication-row"><h2>Currently</h2><ul><li><a href="https://lifehacker.com/author/pixeldetective">Lifehacker</a></li><li><a href="https://www.pcmag.com/authors/khamosh-pathak">PCMag</a></li><li><a href="https://www.slashgear.com/author/khamoshpathak/">SlashGear</a></li></ul></div>
+<div class="publication-row"><h2>Previously</h2><ul><li><a href="https://www.androidauthority.com/author/khamoshpathak/">Android Authority</a></li><li><a href="https://zapier.com/blog/author/khamosh-pathak/">Zapier</a></li></ul></div>
+</nav>
+{{ if where site.RegularPages "Section" "posts" }}<p class="notes-link"><a href="{{ "posts/" | relURL }}">Notes</a></p>{{ end }}
+{{ end }}
