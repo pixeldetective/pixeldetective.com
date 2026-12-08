@@ -1,0 +1,6 @@
+baseURL = 'https://pixeldetective.com/'
+locale = 'en'
+title = 'Khamosh Pathak'
+disableKinds = ['taxonomy', 'term']
+[params]
+  description = 'Khamosh Pathak is a freelance technology writer covering apps, software, and the ways technology fits into everyday life.'
